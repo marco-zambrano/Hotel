@@ -1,15 +1,23 @@
-# Verdant Haven Resort 🏨
+# Verdant Haven Resort
 
-¡Bienvenido a la página web de **Verdant Haven Resort**! Este proyecto está diseñado para mostrar la belleza y los servicios exclusivos que ofrece nuestro resort, ubicado en un entorno natural único. Aquí encontrarás información sobre el desarrollo de la página, su estructura y cómo contribuir.
+![Portada de Verdant Haven Resort con la sección de servicios](docs/portada.webp)
 
-## Descripción del Proyecto ✏️
+Sitio de una página para un resort ficticio, hecho con HTML, CSS y JavaScript sin frameworks.
 
-**Verdant Haven Resort** es un hotel de lujo que combina la comodidad moderna con la serenidad de la naturaleza. Nuestra página web tiene como objetivo proporcionar a los visitantes una experiencia en línea que refleje la tranquilidad y el lujo que ofrecemos en persona. 
+**En línea:** [marco-zambrano.github.io/Hotel](https://marco-zambrano.github.io/Hotel/)
 
-El sitio web incluye:
-- Información sobre habitaciones y suites.
-- Galería de imágenes del resort y sus alrededores.
-- Detalles sobre servicios adicionales (jacuzzi, restaurantes, cuartos).
-- Reservas en línea.
-- Testimonios de clientes.
-- Información de contacto y ubicación.
+## Secciones
+
+- Habitaciones y suites
+- Galería
+- Servicios
+- Opiniones de huéspedes
+- Contacto y ubicación
+
+Es una maqueta: los formularios de reserva y contacto no envían datos, y las opiniones son de ejemplo.
+
+Las fotos se cargan desde `zezenta.shop`, un dominio que ya no responde, así que hoy no se ven.
+
+## Ver en local
+
+No tiene dependencias ni compilación: abre `index.html` en el navegador.
